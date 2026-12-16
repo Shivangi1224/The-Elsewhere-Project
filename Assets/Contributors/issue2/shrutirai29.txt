@@ -36,6 +36,6 @@ As noted above, the room remains the main focus of the interface. Secondary area
 
 Figma
 
-https://www.figma.com/proto/2HC3WrMw5FXSabwQsEx7z0/Untitled?node-id=0-1&t=5AKC0Hd5uOgcbNbe-1
+https://www.figma.com/proto/2HC3WrMw5FXSabwQsEx7z0/Untitled?node-id=0-1&t=MSqKBgYemnw9gTuJ-1
 
 (Anyone can view this figma.)

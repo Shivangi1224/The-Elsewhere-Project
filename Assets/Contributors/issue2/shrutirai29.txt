@@ -1,17 +1,41 @@
-1. Design Explanation
+The Elsewhere Project
 
-- Visual Hierarchy: The Room occupies the largest area on the top-left of the 640x360 canvas so the player's attention stays on the environment and interactable objects first, while dialogue, tabs, and actions remain secondary and easy to scan.
-- Law of Proximity: Related controls are grouped tightly into four distinct zones—Room, Dialogue, Visitor's Panel, and Actions—so players naturally associate the dialogue portrait with spoken text, tabs with their panel content, and the 6 gameplay verbs together.
-- Consistency & Alignment: All four regions align to a clean grid with uniform borders, consistent button shapes, and a cohesive muted color palette so every panel feels part of the same interface.
-- Contrast: Active tabs (Inventory / Solve / Map), selected Ward/Floor items, and interactive buttons use darker/higher-contrast fills against lighter panel backgrounds so the current state is immediately clear at 640x360 resolution.
+Shrutirai29
 
-2. Interface Rationale
+Design
 
-- The Room (Top-Left): Placed as the primary focal window with clear space for interactable objects (e.g., Bed, Table, Door) without UI overlap.
-- The Dialogue Box (Bottom-Left): Positioned directly beneath The Room so the player's eyes move naturally downward from the scene to read character dialogue alongside the speaker's portrait and name.
-- The Visitor's Panel (Top-Right): Consolidates Inventory (6 slots in a 2x3 grid), Solve (clue/evidence list), and Map (Wards list transitioning to Floors within the selected Ward, with Up/Down navigation and active Ward/Floor indicators) inside a single tabbed container so switching views never shifts the overall layout.
-- Actions (Bottom-Right): Placed directly under the Visitor's Panel in a compact 2x3 grid containing all six actions (Examine, Use, Talk, Take, Open, Move) for quick reach while interacting with the room or inventory.
+The game interface has been designed using principles including visual hierarchy, proximity, uniformity and contrast – all helping to produce an easy to use interface which also supports the theme of The Elsewhere Project.
 
-3. Figma Link
+Visual hierarchy is used to allow the room to dominate the interface. Whilst this is not central to the game (as exploration is) secondary areas such as conversation, inventory, information and map, along with player initiated actions, remain easily identifiable.
+
+Items relating to each other are grouped together using the principle of Proximity. For example both the character image and conversation details are grouped together. Similarly, the Inventory, Solve and Map options are grouped within a ‘Visitors Panel’. Six action buttons are then positioned beneath this panel. This assists users to recognise which items relate to each other.
+
+Uniformity is used throughout the interface – for example, panels, buttons, fonts and colours remain the same regardless of which part of the interface is displayed. Again, the Inventory, Solve and Map interfaces all utilise the Visitors Panel – ensuring uniformity continues when moving between these areas.
+
+Items (room, conversation, Visitors Panel, tabs, object holders and action buttons) are aligned using the principle of Alignment. Uniform alignment further assists users to easily scan the interface.
+
+Contrast is used to emphasise key areas of the interface including titles, selected tabs and clickable areas. It also enables important information to stand out. Alongside this, a limited range of colours has been used to support the theme of The Elsewhere Project. Text and buttons remain easy to read.
+
+Interface
+
+The interface has been designed to match the 640 x 360 pixel size of the game play area. As previously noted, the room dominates the interface – assisting players to concentrate on exploring and collecting items within this area.
+
+Below the room is a dialogues area. This provides a sense that conversations relate to the room. Within this area there is a character image, plus the name of the person speaking – alongside a text area for entering conversations. This allows players to recognise who is speaking.
+
+The Visitors Panel is positioned to one side of the interface. This provides easy access to the various areas of the interface (without obstructing the room). Within this panel are three tabs – Inventory, Solve and Map. Again, this ensures a uniform, small interface which remains consistent as players move between different areas.
+
+Six object holders are provided within the Inventory area. Items are organised in a regular pattern – aiding recognition and maintaining a well ordered interface.
+
+Information relating to information gathered (clues and evidence) is listed on the Solve tab. Players can therefore easily check what they have found – without diverting attention away from the room.
+
+Within the Map tab initially the Wards are shown. Selecting a Ward changes the Visitors Panel to display the Floors within that Ward. Buttons labelled Up and Down allow players to navigate between floors. Selected Wards and current floors are highlighted. Both versions of the map are contained within the Visitors Panel to maintain a uniform interface.
+
+The six action buttons (Examine, Use, Talk, Take, Open and Move) are positioned under the Visitors Panel. Grouping them in this way assists players to locate actions easily. Player initiated actions are thus kept distinct from both items gathered and information collected.
+
+As noted above, the room remains the main focus of the interface. Secondary areas provide locations for dialogues, items, information, map and actions.
+
+Figma
 
 https://www.figma.com/proto/2HC3WrMw5FXSabwQsEx7z0/Untitled?node-id=0-1&t=5AKC0Hd5uOgcbNbe-1
+
+(Anyone can view this figma.)

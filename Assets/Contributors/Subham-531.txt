@@ -1,0 +1,11 @@
+The Visitor
+Call me Subham. I am a B.Tech CSE student at Chandigarh University who likes building full-stack projects and contributing to open source.
+
+The Player
+I love games that make exploration feel rewarding. A mechanic I enjoy is unlocking new areas after solving a puzzle, because it makes progress feel earned.
+
+The Future
+I am looking forward to learning more game development and building small interactive experiences.
+
+The Unexplained
+I am building Retrivo, a smart campus lost and found system, and I enjoy turning everyday problems into useful software.
